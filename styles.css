@@ -78,3 +78,11 @@ th { border-bottom: 3px double var(--line); }
 .logo-row img { max-width: 120px; max-height: 80px; background: #fff; }
 .logo-row .button { width: auto; margin: 0; }
 p { overflow-wrap: anywhere; }
+.accounts { list-style: none; margin: 12px 0; padding: 0; background: var(--sheet); border: 1px solid var(--line); }
+.accounts li + li { border-top: 1px solid var(--line); }
+.accounts a { display: block; padding: 14px 12px; color: var(--ink); text-decoration: none; font-weight: 600; overflow-wrap: anywhere; }
+.account-title { font-size: 1.4rem; overflow-wrap: anywhere; }
+.ledger th, .ledger td { padding-inline: 6px; }
+details { margin-top: 20px; } summary { padding: 8px 0; color: var(--muted); }
+h2 + input[type="search"] { display: block; }
+main a { color: var(--binding); } main a.button.primary { color: var(--on-binding); } .accounts a { color: var(--ink); }
