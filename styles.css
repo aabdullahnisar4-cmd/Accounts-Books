@@ -100,7 +100,7 @@ main a { color: var(--binding); } main a.button.primary { color: var(--on-bindin
 a.button.wide { margin-top: 12px; }
 .totals dd { overflow-wrap: anywhere; font-size: 1.3rem; }
 .warning { margin-top: 16px; padding: 12px; background: var(--sheet); border: 2px solid var(--debit); border-radius: 6px; } .warning .button { width: 100%; margin: 0; }
-.hero { background: var(--binding); color: var(--on-binding); border-radius: 12px; padding: 24px 16px; margin-top: 12px; text-align: center; }
+.hero { background: var(--sheet); border: 2px solid var(--line); border-radius: 12px; padding: 24px 16px; margin-top: 12px; text-align: center; }
 .hero p { margin: 0 0 4px; font-size: .95rem; }
 .hero strong { display: block; font-size: clamp(1.7rem, 9vw, 2.6rem); line-height: 1.2; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 .tabs { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 32px; border-bottom: 1px solid var(--line); }
@@ -113,3 +113,5 @@ a.button.wide { margin-top: 12px; }
 .entries li.gone .what, .entries button .what { grid-column: 1; }
 .entries .by { grid-column: 1 / -1; font-size: .8rem; color: var(--muted); }
 .who-did { margin: 24px 0 0; font-size: .9rem; color: var(--muted); } .who-did dd { margin: 0 0 8px; color: var(--ink); }
+.hero strong:not(.debit):not(.credit) { color: var(--ink); }
+.preview { display: block; width: 100%; margin-top: 16px; border: 1px solid var(--line); }
