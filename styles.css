@@ -99,3 +99,4 @@ main a { color: var(--binding); } main a.button.primary { color: var(--on-bindin
 .balance strong { font-size: 1.4rem; font-variant-numeric: tabular-nums; }
 a.button.wide { margin-top: 12px; }
 .totals dd { overflow-wrap: anywhere; font-size: 1.3rem; }
+.warning { margin-top: 16px; padding: 12px; background: var(--sheet); border: 2px solid var(--debit); border-radius: 6px; } .warning .button { width: 100%; margin: 0; }
