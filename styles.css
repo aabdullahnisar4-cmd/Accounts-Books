@@ -115,3 +115,5 @@ a.button.wide { margin-top: 12px; }
 .who-did { margin: 24px 0 0; font-size: .9rem; color: var(--muted); } .who-did dd { margin: 0 0 8px; color: var(--ink); }
 .hero strong:not(.debit):not(.credit) { color: var(--ink); }
 .preview { display: block; width: 100%; margin-top: 16px; border: 1px solid var(--line); }
+.offline { background: var(--sheet); border: 2px solid var(--debit); border-radius: 6px; padding: 10px 12px; font-weight: 600; }
+.logo { width: 80px; height: 80px; border-radius: 18px; }
