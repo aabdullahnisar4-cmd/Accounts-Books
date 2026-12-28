@@ -7,9 +7,9 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink);
   font: 17px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-main { max-width: 46rem; margin: 0 auto; padding-block: 16px calc(96px + env(safe-area-inset-bottom, 0px));
+main { max-width: 46rem; margin: 0 auto; padding-block: calc(36px + env(safe-area-inset-top, 0px)) calc(96px + env(safe-area-inset-bottom, 0px));
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-h1 { font-size: 1.7rem; margin: 8px 0 16px; padding-bottom: 8px; border-bottom: 3px double var(--line); }
+h1 { font-size: 1.7rem; margin: 8px 0 16px; }
 h2 { font-size: 1.15rem; margin: 24px 0 8px; }
 .stage-note, .hint { color: var(--muted); font-size: .9rem; margin: 8px 0; }
 .empty { background: var(--sheet); border: 1px dashed var(--line); padding: 16px; margin: 12px 0; color: var(--muted); }
@@ -114,15 +114,8 @@ main .menu a { color: var(--ink); }
 .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--debit); flex: none; }
 .dot.on { background: var(--credit); }
 .link { border: 0; background: none; padding: 8px 0; font: inherit; color: var(--binding); text-decoration: underline; }
-.card { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 20px 16px; }
-.card p { margin: 0; text-align: center; }
-.card-account { font-weight: 600; font-size: 1.1rem; }
-.card .card-amount { margin-top: 10px; font-size: clamp(1.7rem, 9vw, 2.4rem); font-weight: 700; font-variant-numeric: tabular-nums; }
-.card .card-kind { font-weight: 600; }
-.card dl { margin: 18px 0 8px; }
-.card dt { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: .85rem; color: var(--muted); }
-.card dd { margin: 2px 0 0; overflow-wrap: anywhere; }
-.history-toggle { display: block; margin: 8px 0 0 auto; min-height: 44px; padding: 0 4px; border: 0; background: none; font: inherit; font-size: .9rem; color: var(--muted); }
+.entry-head { display: flex; align-items: center; justify-content: space-between; }
+.info { min-width: 44px; min-height: 44px; border: 0; background: none; font: inherit; font-size: 1.5rem; color: var(--muted); }
 .history { list-style: none; margin: 0; padding: 0; font-size: .9rem; }
 .history li { display: flex; flex-direction: column; padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
 .history span { color: var(--muted); }
