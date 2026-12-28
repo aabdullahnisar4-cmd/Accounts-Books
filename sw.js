@@ -1,6 +1,6 @@
 // Keeps a copy of the app's own files so it opens quickly, even with a weak connection.
 // The offline copy of the books is not kept here: see src/store.ts.
-const VERSION = "1798496481957";
+const VERSION = "1798497497887";
 const CACHE = "desk-" + VERSION;
 const FILES = ["./", "styles.css?v=" + VERSION, "config.js?v=" + VERSION, "main.js?v=" + VERSION,
   "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
