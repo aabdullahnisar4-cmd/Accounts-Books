@@ -1,20 +1,8 @@
-/* A bound register: ink-blue binding, cool paper, red debit and green credit */
+/* Warm beige, white cards, graphite buttons, red debit and green credit */
 :root {
-  --paper: #f3f6f8; --sheet: #ffffff; --ink: #14222e; --muted: #526372;
-  --line: #c9d5de; --binding: #173f5f; --on-binding: #ffffff;
-  --debit: #a32424; --credit: #17663a; color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --paper: #0f171e; --sheet: #18232d; --ink: #e8eef3; --muted: #9fb0bf;
-    --line: #2f404f; --binding: #8cc4ee; --on-binding: #0c1a26;
-    --debit: #ff9a94; --credit: #7fd6a0; color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --paper: #0f171e; --sheet: #18232d; --ink: #e8eef3; --muted: #9fb0bf;
-  --line: #2f404f; --binding: #8cc4ee; --on-binding: #0c1a26;
-  --debit: #ff9a94; --credit: #7fd6a0; color-scheme: dark;
+  --paper: #eeece5; --sheet: #ffffff; --ink: #000000; --muted: #666666;
+  --line: #e0ded6; --binding: #303936; --on-binding: #ffffff;
+  --debit: #d94b4b; --credit: #26945b; color-scheme: light;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink);
