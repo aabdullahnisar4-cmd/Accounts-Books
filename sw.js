@@ -1,6 +1,6 @@
 // Keeps a copy of the app's own files so it opens quickly, even with a weak connection.
 // The offline copy of the books is not kept here: see src/store.ts.
-const VERSION = "1798537280367";
+const VERSION = "1798634259775";
 const CACHE = "desk-" + VERSION;
 const FILES = ["./", "styles.css?v=" + VERSION, "config.js?v=" + VERSION, "main.js?v=" + VERSION,
   "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
@@ -17,17 +17,13 @@ self.addEventListener("activate", (event) => {
     .then(() => self.clients.claim()));
 });
 
+// The saved files are used at once, so a weak connection never delays opening.
+// A new version is fetched in the background and used the next time the app is opened.
 self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET" || !request.url.startsWith(self.registration.scope)) return;
   const page = request.mode === "navigate";
-  const saved = async () => (await caches.open(CACHE)).match(page ? "./" : request);
-  // Newest version from the internet first; the saved copy if that fails or takes too long
-  const fresh = fetch(request.url, { cache: "no-cache" }).then((response) => {
-    if (!response.ok) throw new Error(response.status);
-    return response;
-  });
-  const slow = new Promise((done) => setTimeout(done, 4000)).then(saved);
-  event.respondWith(Promise.race([fresh, slow.then((copy) => copy || fresh)])
-    .catch(async () => (await saved()) || Response.error()));
+  event.respondWith(caches.open(CACHE)
+    .then((cache) => cache.match(page ? "./" : request))
+    .then((saved) => saved || fetch(request)));
 });

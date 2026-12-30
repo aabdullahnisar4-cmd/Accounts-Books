@@ -119,3 +119,15 @@ main .menu a { color: var(--ink); }
 .history { list-style: none; margin: 0; padding: 0; font-size: .9rem; }
 .history li { display: flex; flex-direction: column; padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
 .history span { color: var(--muted); }
+
+/* small account tools at the top, so a long ledger does not push them away */
+.tools { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
+.tools button { min-height: 40px; padding: 4px 10px; font: inherit; font-size: .85rem; color: var(--binding);
+  background: var(--sheet); border: 1px solid var(--line); border-radius: 8px; }
+.tools button[aria-expanded="true"] { background: var(--binding); color: var(--on-binding); border-color: var(--binding); }
+.panel { margin-bottom: 8px; }
+.dates { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.dates > div { min-width: 0; }
+.dates input { padding: 8px; }
+.offline .dot { display: inline-block; margin-right: 8px; }
+.offline { font-size: .9rem; }
